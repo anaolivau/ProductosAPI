@@ -40,7 +40,7 @@ app.UseAuthorization();
 app.MapGet("/", () => Results.Redirect("/swagger")).ExcludeFromDescription();
 app.MapControllers();
 
-app.Run();
+await app.RunAsync();
 
-[ExcludeFromCodeCoverage(Justification = "Solo contiene configuración de arranque, sin lógica de negocio.")]
+[ExcludeFromCodeCoverage(Justification = "Solo contiene configuraciÃ³n de arranque, sin lÃ³gica de negocio.")]
 public partial class Program { }
